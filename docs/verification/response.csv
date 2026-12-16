@@ -1,0 +1,21 @@
+Character,Region,Blender peak mm,Player peak mm,Blender final mm,Player final mm,Forward and vertical RMS difference mm,Blender settled at s,Player settled at s
+Vesper,Breast.L,4.5284,4.6485,0.0,0.0,0.03928,2.2333,2.2333
+Vesper,Breast.R,4.5284,4.6485,0.0,0.0,0.03928,2.2333,2.2333
+Vesper,ThighSoft.L,1.7746,1.8477,0.0,0.0,0.02287,2.1667,2.1667
+Vesper,ThighSoft.R,1.7746,1.8477,0.0,0.0,0.02287,2.1667,2.1667
+Vesper,Glute.L,2.2873,2.3783,0.0,0.0,0.02518,2.1333,2.1333
+Vesper,Glute.R,2.2873,2.3783,0.0,0.0,0.02518,2.1333,2.1333
+Aurelia,Breast.L,8.7108,8.8853,0.0003,0.00031,0.05227,2.4333,2.4333
+Aurelia,Breast.R,8.7108,8.8853,0.0003,0.00031,0.05227,2.4333,2.4333
+Aurelia,ThighSoft.L,3.1008,3.2069,0.0,0.0,0.03023,2.2,2.2
+Aurelia,ThighSoft.R,3.1008,3.2069,0.0,0.0,0.03023,2.2,2.2
+Aurelia,Glute.L,3.5551,3.6464,0.0,0.0,0.02828,2.2,2.2
+Aurelia,Glute.R,3.5551,3.6464,0.0,0.0,0.02828,2.2,2.2
+Rowan,Breast.L,4.9211,5.0399,1e-05,1e-05,0.03763,2.2333,2.2333
+Rowan,Breast.R,4.9211,5.0399,1e-05,1e-05,0.03764,2.2333,2.2333
+Rowan,ThighSoft.L,2.3502,2.4357,0.0,0.0,0.02489,2.2,2.2
+Rowan,ThighSoft.R,2.3502,2.4357,0.0,0.0,0.02489,2.2,2.2
+Rowan,Glute.L,2.7931,2.8739,0.0,0.0,0.02597,2.1667,2.1667
+Rowan,Glute.R,2.7931,2.874,0.0,0.0,0.02597,2.1667,2.1667
+Rowan,SleeveSoft.L,1.7391,1.8786,0.0,0.0,0.12194,2.1333,2.1667
+Rowan,SleeveSoft.R,1.7319,1.8701,0.0,0.0,0.12499,2.1333,2.1667

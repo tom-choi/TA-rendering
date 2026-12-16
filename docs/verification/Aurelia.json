@@ -1,0 +1,1358 @@
+{
+  "name": "Aurelia",
+  "source": "94322cc8-3a51-4dd5-8f94-44ba7ed37099/exports/toon-lookdev/golden-toon.blend",
+  "before": {
+    "bones": 97,
+    "meshes": [
+      {
+        "mesh": "Body",
+        "vertices": 25715,
+        "triangles": 49479,
+        "unweighted": 0,
+        "nonUnit": 0,
+        "maxInfluences": 4,
+        "noUV": false,
+        "invalidUV": 0,
+        "outOfRangeUV": 0,
+        "tinyTriangles": 22,
+        "shapes": 23
+      },
+      {
+        "mesh": "Spring_03_back-strap-a",
+        "vertices": 77,
+        "triangles": 148,
+        "unweighted": 0,
+        "nonUnit": 0,
+        "maxInfluences": 2,
+        "noUV": false,
+        "invalidUV": 0,
+        "outOfRangeUV": 0,
+        "tinyTriangles": 0,
+        "shapes": 23
+      },
+      {
+        "mesh": "Spring_02_tail",
+        "vertices": 1267,
+        "triangles": 2477,
+        "unweighted": 0,
+        "nonUnit": 0,
+        "maxInfluences": 2,
+        "noUV": false,
+        "invalidUV": 0,
+        "outOfRangeUV": 0,
+        "tinyTriangles": 0,
+        "shapes": 23
+      },
+      {
+        "mesh": "Spring_04_back-strap-b",
+        "vertices": 76,
+        "triangles": 146,
+        "unweighted": 0,
+        "nonUnit": 0,
+        "maxInfluences": 2,
+        "noUV": false,
+        "invalidUV": 0,
+        "outOfRangeUV": 0,
+        "tinyTriangles": 0,
+        "shapes": 23
+      },
+      {
+        "mesh": "Head",
+        "vertices": 11924,
+        "triangles": 23086,
+        "unweighted": 0,
+        "nonUnit": 0,
+        "maxInfluences": 1,
+        "noUV": false,
+        "invalidUV": 0,
+        "outOfRangeUV": 0,
+        "tinyTriangles": 0,
+        "shapes": 23
+      },
+      {
+        "mesh": "Spring_01_hair",
+        "vertices": 15531,
+        "triangles": 30617,
+        "unweighted": 0,
+        "nonUnit": 0,
+        "maxInfluences": 4,
+        "noUV": false,
+        "invalidUV": 0,
+        "outOfRangeUV": 0,
+        "tinyTriangles": 0,
+        "shapes": 23
+      }
+    ],
+    "materials": [
+      "Golden Toon / arms",
+      "Golden Toon / face",
+      "Golden Toon / hair",
+      "Golden Toon / horns",
+      "Golden Toon / legs",
+      "Golden Toon / tail",
+      "Golden Toon / thin aubergine outline",
+      "Golden Toon / torso"
+    ],
+    "triangles": 105953
+  },
+  "closedAtlasSplits": 102,
+  "contourEdgeSplits": [
+    4464,
+    5938,
+    7729,
+    30
+  ],
+  "discardedBodySlivers": 20,
+  "splitHandEdges": 1331,
+  "contourPolishVertices": 20889,
+  "sideCorrections": 484,
+  "webCorrections": 29,
+  "jointDisplacementMM": {
+    "thumb.L": [
+      0.76,
+      4.23,
+      2.94,
+      10.65
+    ],
+    "little.L": [
+      2.09,
+      4.6,
+      4.82,
+      10.28
+    ],
+    "index.L": [
+      0.78,
+      7.5,
+      5.86,
+      10.1
+    ],
+    "ring.L": [
+      3.06,
+      8.94,
+      6.34,
+      14.11
+    ],
+    "middle.L": [
+      2.8,
+      8.91,
+      7.05,
+      13.71
+    ],
+    "thumb.R": [
+      2.7,
+      5.44,
+      3.81,
+      10.95
+    ],
+    "index.R": [
+      0.86,
+      7.27,
+      6.05,
+      11.03
+    ],
+    "middle.R": [
+      2.79,
+      9.29,
+      7.7,
+      14.61
+    ],
+    "ring.R": [
+      3.99,
+      9.33,
+      7.08,
+      14.96
+    ],
+    "little.R": [
+      2.07,
+      5.0,
+      5.71,
+      11.24
+    ]
+  },
+  "reconciledSplits": {
+    "Body": 2,
+    "Spring_03_back-strap-a": 0,
+    "Spring_02_tail": 0,
+    "Spring_04_back-strap-b": 0,
+    "Spring_01_hair": 0
+  },
+  "helperVertices": {
+    "Breast.L": 1456,
+    "Breast.R": 1462,
+    "BreastTip.L": 1006,
+    "BreastTip.R": 1011,
+    "Elbow.L": 456,
+    "Elbow.R": 458,
+    "ForeRoll1.L": 149,
+    "ForeRoll1.R": 202,
+    "ForeRoll2.L": 444,
+    "ForeRoll2.R": 456,
+    "ForeRoll3.L": 822,
+    "ForeRoll3.R": 877,
+    "Glute.L": 2215,
+    "Glute.R": 2195,
+    "ThighSoft.L": 8805,
+    "ThighSoft.R": 8809
+  },
+  "dualQuaternionBody": true,
+  "armRig": {
+    "shoulder.L": {
+      "pivotMM": [
+        42.63,
+        -75.43,
+        1347.83
+      ],
+      "dorsalAxis": [
+        -0.13899,
+        0.97292,
+        0.18468
+      ]
+    },
+    "upper_arm.L": {
+      "pivotMM": [
+        134.45,
+        -62.31,
+        1347.83
+      ],
+      "dorsalAxis": [
+        0.13267,
+        0.00758,
+        0.99113
+      ]
+    },
+    "lower_arm.L": {
+      "pivotMM": [
+        364.01,
+        -49.19,
+        1317.0
+      ],
+      "dorsalAxis": [
+        0.04018,
+        -0.00102,
+        0.99919
+      ]
+    },
+    "hand.L": {
+      "pivotMM": [
+        571.86,
+        -54.45,
+        1308.64
+      ],
+      "dorsalAxis": [
+        0.02746,
+        0.00096,
+        0.99962
+      ]
+    },
+    "shoulder.R": {
+      "pivotMM": [
+        -36.07,
+        -75.43,
+        1347.83
+      ],
+      "dorsalAxis": [
+        0.13899,
+        0.97292,
+        0.18468
+      ]
+    },
+    "upper_arm.R": {
+      "pivotMM": [
+        -127.9,
+        -62.31,
+        1347.83
+      ],
+      "dorsalAxis": [
+        -0.13267,
+        0.00758,
+        0.99113
+      ]
+    },
+    "lower_arm.R": {
+      "pivotMM": [
+        -357.45,
+        -49.19,
+        1317.0
+      ],
+      "dorsalAxis": [
+        -0.03812,
+        -0.00108,
+        0.99927
+      ]
+    },
+    "hand.R": {
+      "pivotMM": [
+        -576.59,
+        -55.39,
+        1308.63
+      ],
+      "dorsalAxis": [
+        -0.02746,
+        0.00096,
+        0.99962
+      ]
+    }
+  },
+  "strandFields": {
+    "head_00001": {
+      "roots": 48,
+      "vertices": 15531,
+      "weldedSplits": 14,
+      "beforeTransportP95": 41.14,
+      "p95EdgeAngle": 33.65
+    }
+  },
+  "flexionTargets": {
+    "HipFold_L": 10733,
+    "KneeFold_L": 1641,
+    "HipFold_R": 10657,
+    "KneeFold_R": 1584
+  },
+  "originalMeshesOnly": true,
+  "after": {
+    "bones": 113,
+    "meshes": [
+      {
+        "mesh": "Body",
+        "vertices": 45105,
+        "triangles": 88199,
+        "unweighted": 0,
+        "nonUnit": 0,
+        "maxInfluences": 4,
+        "noUV": false,
+        "invalidUV": 0,
+        "outOfRangeUV": 0,
+        "tinyTriangles": 0,
+        "shapes": 4
+      },
+      {
+        "mesh": "Spring_03_back-strap-a",
+        "vertices": 77,
+        "triangles": 148,
+        "unweighted": 0,
+        "nonUnit": 0,
+        "maxInfluences": 2,
+        "noUV": false,
+        "invalidUV": 0,
+        "outOfRangeUV": 0,
+        "tinyTriangles": 0,
+        "shapes": 0
+      },
+      {
+        "mesh": "Spring_02_tail",
+        "vertices": 1267,
+        "triangles": 2477,
+        "unweighted": 0,
+        "nonUnit": 0,
+        "maxInfluences": 2,
+        "noUV": false,
+        "invalidUV": 0,
+        "outOfRangeUV": 0,
+        "tinyTriangles": 0,
+        "shapes": 0
+      },
+      {
+        "mesh": "Spring_04_back-strap-b",
+        "vertices": 76,
+        "triangles": 146,
+        "unweighted": 0,
+        "nonUnit": 0,
+        "maxInfluences": 2,
+        "noUV": false,
+        "invalidUV": 0,
+        "outOfRangeUV": 0,
+        "tinyTriangles": 0,
+        "shapes": 0
+      },
+      {
+        "mesh": "Head",
+        "vertices": 11924,
+        "triangles": 23086,
+        "unweighted": 0,
+        "nonUnit": 0,
+        "maxInfluences": 1,
+        "noUV": false,
+        "invalidUV": 0,
+        "outOfRangeUV": 0,
+        "tinyTriangles": 0,
+        "shapes": 28
+      },
+      {
+        "mesh": "Spring_01_hair",
+        "vertices": 15531,
+        "triangles": 30617,
+        "unweighted": 0,
+        "nonUnit": 0,
+        "maxInfluences": 4,
+        "noUV": false,
+        "invalidUV": 0,
+        "outOfRangeUV": 0,
+        "tinyTriangles": 0,
+        "shapes": 0
+      }
+    ],
+    "materials": [
+      "Aurelia_Arms",
+      "Aurelia_Face",
+      "Aurelia_Hair",
+      "Aurelia_Horns",
+      "Aurelia_Legs",
+      "Aurelia_Tail",
+      "Aurelia_Torso"
+    ],
+    "triangles": 144673
+  },
+  "basisDeltaMM": {
+    "Body": 0.0,
+    "Head": 0.0
+  },
+  "blenderMotion": {
+    "name": "Aurelia",
+    "contacts": {
+      "capsules": 15,
+      "projections": 175,
+      "maxResidualMM": 0.0
+    },
+    "surfaces": {
+      "Spring_03_back-strap-a / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 2,
+        "peakFrame": 0
+      },
+      "Spring_02_tail / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 17,
+        "peakFrame": 0
+      },
+      "Spring_04_back-strap-b / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": 0
+      },
+      "Spring_01_hair / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": 0
+      }
+    },
+    "frames": 91,
+    "links": 33,
+    "gripChecks": 60,
+    "peakDegrees": 11.4099,
+    "failures": 0,
+    "sections": {
+      "elbow.L": {
+        "pairs": 8204,
+        "minRatio": 1.0001,
+        "maxRatio": 1.0002,
+        "maxStep": 2e-05
+      },
+      "forearm.L": {
+        "pairs": 72,
+        "minRatio": 1.0,
+        "maxRatio": 1.0,
+        "maxStep": 3e-05
+      },
+      "wrist.L": {
+        "pairs": 806,
+        "minRatio": 0.9999,
+        "maxRatio": 1.0001,
+        "maxStep": 2e-05
+      },
+      "elbow.R": {
+        "pairs": 4888,
+        "minRatio": 1.0,
+        "maxRatio": 1.0001,
+        "maxStep": 1e-05
+      },
+      "forearm.R": {
+        "pairs": 102,
+        "minRatio": 0.9998,
+        "maxRatio": 1.0002,
+        "maxStep": 3e-05
+      },
+      "wrist.R": {
+        "pairs": 730,
+        "minRatio": 1.0,
+        "maxRatio": 1.0001,
+        "maxStep": 1e-05
+      }
+    },
+    "fingers": {
+      "bind": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      },
+      "Curl": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      },
+      "Point": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      }
+    }
+  },
+  "blenderSettle": {
+    "frames": 96,
+    "contacts": {
+      "capsules": 15,
+      "projections": 140,
+      "maxResidualMM": 0.0
+    },
+    "surfaces": {
+      "Spring_03_back-strap-a / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 2,
+        "peakFrame": 0
+      },
+      "Spring_02_tail / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 18,
+        "peakFrame": 0
+      },
+      "Spring_04_back-strap-b / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": 0
+      },
+      "Spring_01_hair / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": 0
+      }
+    },
+    "response": {
+      "Breast.L": {
+        "peakMM": 8.7108,
+        "peakStepMM": 3.2504,
+        "minVerticalMM": -8.5855,
+        "maxVerticalMM": 5.3469,
+        "endMM": 0.0003,
+        "peakStrain": 0.019747,
+        "peakTime": 0.7667,
+        "settledAtSeconds": 2.4333,
+        "reboundRangeMM": [
+          -1.0293,
+          4.3072
+        ]
+      },
+      "Breast.R": {
+        "peakMM": 8.7108,
+        "peakStepMM": 3.2504,
+        "minVerticalMM": -8.5855,
+        "maxVerticalMM": 5.3469,
+        "endMM": 0.0003,
+        "peakStrain": 0.019747,
+        "peakTime": 0.7667,
+        "settledAtSeconds": 2.4333,
+        "reboundRangeMM": [
+          -1.0293,
+          4.3072
+        ]
+      },
+      "Glute.L": {
+        "peakMM": 3.5551,
+        "peakStepMM": 1.3819,
+        "minVerticalMM": -3.5534,
+        "maxVerticalMM": 2.1443,
+        "endMM": 0.0,
+        "peakStrain": 0.010068,
+        "peakTime": 0.7667,
+        "settledAtSeconds": 2.2,
+        "reboundRangeMM": [
+          -0.264,
+          1.1011
+        ]
+      },
+      "Glute.R": {
+        "peakMM": 3.5551,
+        "peakStepMM": 1.3819,
+        "minVerticalMM": -3.5534,
+        "maxVerticalMM": 2.1443,
+        "endMM": 0.0,
+        "peakStrain": 0.010068,
+        "peakTime": 0.7667,
+        "settledAtSeconds": 2.2,
+        "reboundRangeMM": [
+          -0.264,
+          1.1011
+        ]
+      },
+      "ThighSoft.L": {
+        "peakMM": 3.1008,
+        "peakStepMM": 1.2971,
+        "minVerticalMM": -3.0579,
+        "maxVerticalMM": 1.8339,
+        "endMM": 0.0,
+        "peakStrain": 0.009173,
+        "peakTime": 1.6667,
+        "settledAtSeconds": 2.2,
+        "reboundRangeMM": [
+          -0.2623,
+          0.6649
+        ]
+      },
+      "ThighSoft.R": {
+        "peakMM": 3.1008,
+        "peakStepMM": 1.2971,
+        "minVerticalMM": -3.0579,
+        "maxVerticalMM": 1.8339,
+        "endMM": 0.0,
+        "peakStrain": 0.009173,
+        "peakTime": 1.6667,
+        "settledAtSeconds": 2.2,
+        "reboundRangeMM": [
+          -0.2623,
+          0.6649
+        ]
+      }
+    },
+    "tipLagMM": {
+      "BreastTip.L": 0.84093,
+      "BreastTip.R": 0.84093
+    },
+    "chestLayers": {
+      "triangles": 7187,
+      "patches": 3,
+      "bindTrianglePairs": 1726,
+      "peakAdditionalPairs": 20,
+      "peakNewPatchContacts": 0
+    }
+  },
+  "vertexGroups": {
+    "oppositeSide": 0,
+    "multiDigit": 0,
+    "fingerVertices": {
+      "thumb_proximal.L": 575,
+      "thumb_intermediate.L": 275,
+      "thumb_distal.L": 217,
+      "index_proximal.L": 345,
+      "index_intermediate.L": 194,
+      "index_distal.L": 165,
+      "middle_proximal.L": 335,
+      "middle_intermediate.L": 230,
+      "middle_distal.L": 174,
+      "ring_proximal.L": 352,
+      "ring_intermediate.L": 232,
+      "ring_distal.L": 175,
+      "little_proximal.L": 635,
+      "little_intermediate.L": 203,
+      "little_distal.L": 174,
+      "thumb_proximal.R": 566,
+      "thumb_intermediate.R": 271,
+      "thumb_distal.R": 212,
+      "index_proximal.R": 336,
+      "index_intermediate.R": 190,
+      "index_distal.R": 168,
+      "middle_proximal.R": 333,
+      "middle_intermediate.R": 227,
+      "middle_distal.R": 175,
+      "ring_proximal.R": 342,
+      "ring_intermediate.R": 231,
+      "ring_distal.R": 175,
+      "little_proximal.R": 639,
+      "little_intermediate.R": 202,
+      "little_distal.R": 174
+    }
+  },
+  "unity": {
+    "name": "Aurelia",
+    "valid": "True",
+    "human": "True",
+    "triangles": "144673",
+    "skinnedVertices": "83885",
+    "weightErrors": "0",
+    "missingUV": "0",
+    "shapeChannels": "32",
+    "simulatedLinks": "33",
+    "maxStretchMetres": "5.0664E-07",
+    "capsules": "15",
+    "projections": "2062",
+    "maxResidualMM": "0",
+    "softRegions": "6",
+    "peakSoftMM": "8.711",
+    "wristDegrees": "42.00",
+    "elbowDegrees": "117.04",
+    "forearmRollDegrees": "103.86",
+    "unmapped": ""
+  },
+  "playback": {
+    "model": "Aurelia",
+    "device": "NVIDIA GeForce RTX 5080",
+    "width": "1920",
+    "height": "1080",
+    "frames": "360",
+    "fps": "673.6",
+    "p50ms": "1.464",
+    "p95ms": "1.722",
+    "springLinks": "33",
+    "peakAngle": "12.000",
+    "stretchMetres": "4.9174E-07",
+    "capsules": "15",
+    "projections": "317",
+    "maxResidualMM": "0"
+  },
+  "editorPlayerSSIM": 0.999945,
+  "playerMotion": {
+    "frames": 48,
+    "surfaces": {
+      "Spring_01_hair / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": null
+      },
+      "Spring_02_tail / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 19,
+        "peakFrame": null
+      },
+      "Spring_03_back-strap-a / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 2,
+        "peakFrame": null
+      },
+      "Spring_04_back-strap-b / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": null
+      }
+    },
+    "sections": {
+      "elbow.L": {
+        "pairs": 8203,
+        "minRatio": 0.9979,
+        "maxRatio": 0.998,
+        "maxStep": 3e-05
+      },
+      "forearm.L": {
+        "pairs": 72,
+        "minRatio": 0.9996,
+        "maxRatio": 1.0,
+        "maxStep": 5e-05
+      },
+      "wrist.L": {
+        "pairs": 806,
+        "minRatio": 0.9974,
+        "maxRatio": 0.9977,
+        "maxStep": 0.00015
+      },
+      "elbow.R": {
+        "pairs": 4888,
+        "minRatio": 0.9971,
+        "maxRatio": 0.9975,
+        "maxStep": 6e-05
+      },
+      "forearm.R": {
+        "pairs": 102,
+        "minRatio": 0.9998,
+        "maxRatio": 1.0,
+        "maxStep": 4e-05
+      },
+      "wrist.R": {
+        "pairs": 730,
+        "minRatio": 0.9978,
+        "maxRatio": 0.998,
+        "maxStep": 6e-05
+      }
+    },
+    "response": {
+      "Breast.L": {
+        "peakMM": 0.2027,
+        "peakStepMM": 0.0257,
+        "minVerticalMM": -0.0606,
+        "maxVerticalMM": 0.0289,
+        "endMM": 0.04864,
+        "peakStrain": 0.000139,
+        "peakTime": 0.8667
+      },
+      "Breast.R": {
+        "peakMM": 0.2117,
+        "peakStepMM": 0.0268,
+        "minVerticalMM": -0.0642,
+        "maxVerticalMM": 0.0324,
+        "endMM": 0.0378,
+        "peakStrain": 0.000148,
+        "peakTime": 2.4667
+      },
+      "Glute.L": {
+        "peakMM": 0.0,
+        "peakStepMM": 0.0,
+        "minVerticalMM": 0.0,
+        "maxVerticalMM": 0.0,
+        "endMM": 0.0,
+        "peakStrain": 0.0,
+        "peakTime": 0.0667
+      },
+      "Glute.R": {
+        "peakMM": 0.0,
+        "peakStepMM": 0.0,
+        "minVerticalMM": 0.0,
+        "maxVerticalMM": 0.0,
+        "endMM": 0.0,
+        "peakStrain": 0.0,
+        "peakTime": 0.0667
+      },
+      "ThighSoft.L": {
+        "peakMM": 0.0,
+        "peakStepMM": 0.0,
+        "minVerticalMM": 0.0,
+        "maxVerticalMM": 0.0,
+        "endMM": 0.0,
+        "peakStrain": 0.0,
+        "peakTime": 0.0667
+      },
+      "ThighSoft.R": {
+        "peakMM": 0.0,
+        "peakStepMM": 0.0,
+        "minVerticalMM": 0.0,
+        "maxVerticalMM": 0.0,
+        "endMM": 0.0,
+        "peakStrain": 0.0,
+        "peakTime": 0.0667
+      }
+    }
+  },
+  "playerSettle": {
+    "frames": 96,
+    "surfaces": {
+      "Spring_01_hair / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": null
+      },
+      "Spring_02_tail / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 19,
+        "peakFrame": null
+      },
+      "Spring_03_back-strap-a / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 2,
+        "peakFrame": null
+      },
+      "Spring_04_back-strap-b / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": null
+      }
+    },
+    "sections": {
+      "elbow.L": {
+        "pairs": 8203,
+        "minRatio": 0.9942,
+        "maxRatio": 0.9984,
+        "maxStep": 0.00048
+      },
+      "forearm.L": {
+        "pairs": 72,
+        "minRatio": 0.9998,
+        "maxRatio": 1.0,
+        "maxStep": 5e-05
+      },
+      "wrist.L": {
+        "pairs": 806,
+        "minRatio": 0.9969,
+        "maxRatio": 0.9995,
+        "maxStep": 0.00038
+      },
+      "elbow.R": {
+        "pairs": 4888,
+        "minRatio": 0.9928,
+        "maxRatio": 0.9981,
+        "maxStep": 0.00062
+      },
+      "forearm.R": {
+        "pairs": 102,
+        "minRatio": 0.9997,
+        "maxRatio": 1.0,
+        "maxStep": 5e-05
+      },
+      "wrist.R": {
+        "pairs": 730,
+        "minRatio": 0.9991,
+        "maxRatio": 0.9999,
+        "maxStep": 0.00014
+      }
+    },
+    "response": {
+      "Breast.L": {
+        "peakMM": 8.8853,
+        "peakStepMM": 3.3013,
+        "minVerticalMM": -8.7577,
+        "maxVerticalMM": 5.4417,
+        "endMM": 0.00031,
+        "peakStrain": 0.020143,
+        "peakTime": 0.7667,
+        "forwardVerticalRmsMM": 0.05227,
+        "settledAtSeconds": 2.4333,
+        "reboundRangeMM": [
+          -1.0505,
+          4.3442
+        ]
+      },
+      "Breast.R": {
+        "peakMM": 8.8853,
+        "peakStepMM": 3.3012,
+        "minVerticalMM": -8.7577,
+        "maxVerticalMM": 5.4417,
+        "endMM": 0.00031,
+        "peakStrain": 0.020143,
+        "peakTime": 0.7667,
+        "forwardVerticalRmsMM": 0.05227,
+        "settledAtSeconds": 2.4333,
+        "reboundRangeMM": [
+          -1.0505,
+          4.3442
+        ]
+      },
+      "Glute.L": {
+        "peakMM": 3.6464,
+        "peakStepMM": 1.4194,
+        "minVerticalMM": -3.6447,
+        "maxVerticalMM": 2.202,
+        "endMM": 0.0,
+        "peakStrain": 0.010327,
+        "peakTime": 0.7667,
+        "forwardVerticalRmsMM": 0.02828,
+        "settledAtSeconds": 2.2,
+        "reboundRangeMM": [
+          -0.2705,
+          1.1011
+        ]
+      },
+      "Glute.R": {
+        "peakMM": 3.6464,
+        "peakStepMM": 1.4194,
+        "minVerticalMM": -3.6447,
+        "maxVerticalMM": 2.202,
+        "endMM": 0.0,
+        "peakStrain": 0.010327,
+        "peakTime": 0.7667,
+        "forwardVerticalRmsMM": 0.02828,
+        "settledAtSeconds": 2.2,
+        "reboundRangeMM": [
+          -0.2705,
+          1.1011
+        ]
+      },
+      "ThighSoft.L": {
+        "peakMM": 3.2069,
+        "peakStepMM": 1.3342,
+        "minVerticalMM": -3.16,
+        "maxVerticalMM": 1.8868,
+        "endMM": 0.0,
+        "peakStrain": 0.00948,
+        "peakTime": 1.6667,
+        "forwardVerticalRmsMM": 0.03023,
+        "settledAtSeconds": 2.2,
+        "reboundRangeMM": [
+          -0.2709,
+          0.6582
+        ]
+      },
+      "ThighSoft.R": {
+        "peakMM": 3.2069,
+        "peakStepMM": 1.3343,
+        "minVerticalMM": -3.16,
+        "maxVerticalMM": 1.8869,
+        "endMM": 0.0,
+        "peakStrain": 0.00948,
+        "peakTime": 1.6667,
+        "forwardVerticalRmsMM": 0.03023,
+        "settledAtSeconds": 2.2,
+        "reboundRangeMM": [
+          -0.2709,
+          0.6582
+        ]
+      }
+    },
+    "chestLayers": {
+      "triangles": 7187,
+      "patches": 3,
+      "bindTrianglePairs": 1726,
+      "peakAdditionalPairs": 21,
+      "peakNewPatchContacts": 0
+    }
+  },
+  "playerPoses": {
+    "frames": 10,
+    "surfaces": {
+      "Spring_01_hair / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": null
+      },
+      "Spring_02_tail / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 19,
+        "peakFrame": null
+      },
+      "Spring_03_back-strap-a / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 2,
+        "peakFrame": null
+      },
+      "Spring_04_back-strap-b / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": null
+      }
+    },
+    "sections": {
+      "elbow.L": {
+        "pairs": 8203,
+        "minRatio": 0.9898,
+        "maxRatio": 1.0,
+        "maxStep": 0.00911
+      },
+      "forearm.L": {
+        "pairs": 72,
+        "minRatio": 0.9556,
+        "maxRatio": 1.0,
+        "maxStep": 0.04328
+      },
+      "wrist.L": {
+        "pairs": 806,
+        "minRatio": 0.9951,
+        "maxRatio": 1.0,
+        "maxStep": 0.00363
+      },
+      "elbow.R": {
+        "pairs": 4888,
+        "minRatio": 0.9852,
+        "maxRatio": 1.0,
+        "maxStep": 0.01393
+      },
+      "forearm.R": {
+        "pairs": 102,
+        "minRatio": 0.9652,
+        "maxRatio": 1.0,
+        "maxStep": 0.03466
+      },
+      "wrist.R": {
+        "pairs": 730,
+        "minRatio": 0.9946,
+        "maxRatio": 1.0,
+        "maxStep": 0.00507
+      }
+    },
+    "armCorePairs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fingers": {
+      "bind": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      },
+      "0": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      },
+      "1": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      },
+      "2": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      },
+      "3": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      },
+      "4": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      },
+      "5": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      },
+      "6": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      },
+      "7": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      },
+      "8": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      },
+      "9": {
+        "L": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        },
+        "R": {
+          "digitPairs": 0,
+          "palmPairs": 0,
+          "thumbBasePairs": 0
+        }
+      }
+    }
+  },
+  "blenderTouch": {
+    "frames": 72,
+    "pressed": 33,
+    "peakFrame": 21,
+    "peakMM": 15.2628,
+    "lipMM": 3.5764,
+    "peakDisplacedML": 19.2336,
+    "recoveryRatio": 1.0,
+    "releaseCrestMM": 1.5617,
+    "endMM": 0.00088,
+    "trianglePairs": 0,
+    "maxPressGapMM": 0.7529,
+    "wristDegrees": 38.382,
+    "surfaces": {
+      "Spring_03_back-strap-a / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 2,
+        "peakFrame": 0
+      },
+      "Spring_02_tail / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 17,
+        "peakFrame": 0
+      },
+      "Spring_04_back-strap-b / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": 0
+      },
+      "Spring_01_hair / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": 0
+      }
+    },
+    "thumbMountPeak": 0,
+    "thumbMountBind": 0,
+    "replay": {
+      "frames": 72,
+      "peakErrorMM": 0.00076,
+      "gapErrorMM": 0.0,
+      "flexion": {
+        "HipFold_L": 1.0,
+        "KneeFold_L": 0.9326,
+        "HipFold_R": 1.0,
+        "KneeFold_R": 0.9326
+      }
+    }
+  },
+  "playerTouch": {
+    "frames": 72,
+    "surfaces": {
+      "Spring_01_hair / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": null
+      },
+      "Spring_02_tail / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 17,
+        "peakFrame": null
+      },
+      "Spring_03_back-strap-a / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 2,
+        "peakFrame": null
+      },
+      "Spring_04_back-strap-b / Body": {
+        "movingFaces": 0,
+        "attachmentFaces": 0,
+        "peakFrame": null
+      }
+    },
+    "sections": {
+      "elbow.L": {
+        "pairs": 8203,
+        "minRatio": 0.9959,
+        "maxRatio": 0.9997,
+        "maxStep": 0.00071
+      },
+      "forearm.L": {
+        "pairs": 72,
+        "minRatio": 0.9997,
+        "maxRatio": 0.9999,
+        "maxStep": 1e-05
+      },
+      "wrist.L": {
+        "pairs": 806,
+        "minRatio": 0.995,
+        "maxRatio": 0.9966,
+        "maxStep": 0.00039
+      },
+      "elbow.R": {
+        "pairs": 4888,
+        "minRatio": 0.9991,
+        "maxRatio": 0.9991,
+        "maxStep": 0.0
+      },
+      "forearm.R": {
+        "pairs": 102,
+        "minRatio": 0.9988,
+        "maxRatio": 0.9988,
+        "maxStep": 0.0
+      },
+      "wrist.R": {
+        "pairs": 730,
+        "minRatio": 0.9997,
+        "maxRatio": 0.9997,
+        "maxStep": 0.0
+      }
+    },
+    "pressed": 33,
+    "peakFrame": 21,
+    "peakMM": 15.2629,
+    "lipMM": 3.5767,
+    "peakDisplacedML": 19.2337,
+    "recoveryRatio": 1.0,
+    "releaseCrestMM": 1.5617,
+    "endMM": 0.00088,
+    "trianglePairs": 0,
+    "maxPressGapMM": 0.7529,
+    "thumbMountBind": 0,
+    "thumbMountPeak": 0
+  },
+  "contactMaxDepthDifferenceMM": 0.00067,
+  "playerReach": {
+    "Body": {
+      "overlappingTrianglePairs": 0,
+      "nearestVertexMM": 1.123
+    }
+  },
+  "playerCaptures": {
+    "stills": [
+      "EyesStudio",
+      "GemStudio",
+      "HairStudio",
+      "FullStudio",
+      "FabricStudio",
+      "BeautyStudio",
+      "BeautySky",
+      "BeautyRain",
+      "BeautySunset"
+    ],
+    "orbitFrames": 48,
+    "settleFrames": 96,
+    "touchFrames": 72
+  }
+}

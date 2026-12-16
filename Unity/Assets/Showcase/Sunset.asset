@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b83a40f4222abe3499341ce89c5301b1, type: 3}
+  m_Name: Sunset
+  m_EditorClassIdentifier: Assembly-CSharp::Meridian.LightRig
+  weather: 4
+  key: {r: 1.24, g: 0.91, b: 0.66, a: 1}
+  shadow: {r: 0.56, g: 0.42, b: 0.63, a: 1}
+  fill: {r: 1, g: 0.55, b: 0.37, a: 1}
+  rim: {r: 1, g: 0.49, b: 0.19, a: 1}
+  fog: {r: 1, g: 0.37, b: 0.17, a: 1}
+  direction: {x: 0.86, y: 0.44, z: 0.17}
+  rimWidth: 0.45
+  rimPower: 0.96
+  softness: 0.13
+  fillPower: 0.27
+  fogPower: 0.2
+  fogCentre: {x: 0, y: 0.35, z: 0}
+  fogRadius: 1.2
+  particles: 1
+  flare: 1
+  rings: 1

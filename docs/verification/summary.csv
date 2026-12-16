@@ -1,0 +1,4 @@
+Character,Source triangles,Final triangles,Bones,Spring links,Player FPS,Median ms,95th percentile ms,Editor/player SSIM
+Vesper,95404,123598,124,38,815.2,1.183,1.464,0.999954
+Aurelia,105953,144673,113,33,673.6,1.464,1.722,0.999945
+Rowan,208480,172787,336,156,416.7,2.236,3.199,0.999931

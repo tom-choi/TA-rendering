@@ -1,0 +1,7 @@
+{
+  "profiles":[
+    {"azimuth":-33,"tilt":14,"sweep":-15,"reach":149,"along":48,"height":880,"bend":[-3,22,22,6,-5],"rate":3.65,"damping":0.39},
+    {"azimuth":-35,"tilt":11,"sweep":-15,"reach":197,"along":49,"height":978,"bend":[0,27,18,1,-8],"rate":3.8,"damping":0.41},
+    {"azimuth":-56,"tilt":12,"sweep":-10,"reach":182,"along":24,"height":1002,"bend":[0,20,17,1,-8],"rate":3.75,"damping":0.38}
+  ]
+}

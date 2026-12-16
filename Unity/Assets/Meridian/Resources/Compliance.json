@@ -1,0 +1,20 @@
+{
+  "profiles": [
+    {"name":"Vesper", "parts":[
+      {"key":"Breast","centre":[54,-273,1106],"width":[70,67,75],"hz":3.15,"damping":0.52,"gain":0.46,"limits":[4,4,7],"inward":2.3,"squash":0.017},
+      {"key":"Glute","centre":[72,-103,817],"width":[117,125,132],"hz":3.6,"damping":0.53,"gain":0.34,"limits":[4,5,6],"inward":3,"squash":0.017},
+      {"key":"ThighSoft","centre":[83,-196,753],"width":[95,119,145],"hz":3.75,"damping":0.56,"gain":0.29,"limits":[3,4,4],"inward":2.5,"squash":0.011}
+    ]},
+    {"name":"Aurelia", "parts":[
+      {"key":"Breast","centre":[85,-219,1231],"width":[98,96,109],"hz":2.65,"damping":0.46,"gain":0.52,"limits":[6,6,10],"inward":3.5,"squash":0.023},
+      {"key":"Glute","centre":[93,9,887],"width":[117,125,132],"hz":3.08,"damping":0.53,"gain":0.34,"limits":[4,5,6],"inward":3,"squash":0.017},
+      {"key":"ThighSoft","centre":[104,-114,828],"width":[105,138,180],"hz":3.30,"damping":0.50,"gain":0.39,"limits":[4,6,6],"inward":3.5,"squash":0.018}
+    ]},
+    {"name":"Rowan", "parts":[
+      {"key":"Breast","centre":[58,-189,1188],"width":[72,88,94],"hz":2.96,"damping":0.53,"gain":0.42,"limits":[4,4,7],"inward":2.5,"squash":0.016},
+      {"key":"Glute","centre":[88,44,848],"width":[117,125,132],"hz":3.32,"damping":0.53,"gain":0.34,"limits":[4,5,6],"inward":3,"squash":0.017},
+      {"key":"ThighSoft","centre":[95,-69,800],"width":[102,119,146],"hz":3.45,"damping":0.52,"gain":0.33,"limits":[3,5,5],"inward":3,"squash":0.015},
+      {"key":"SleeveSoft","centre":[278,-50,1260],"width":[91,97,93],"hz":3.40,"damping":0.48,"gain":0.22,"limits":[4,4,5],"inward":3,"squash":0.015}
+    ]}
+  ]
+}
